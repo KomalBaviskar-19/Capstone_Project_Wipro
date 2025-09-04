@@ -11,6 +11,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/appointments")
+@CrossOrigin("*")
 @RequiredArgsConstructor
 public class AppointmentController {
   private final AppointmentService service;

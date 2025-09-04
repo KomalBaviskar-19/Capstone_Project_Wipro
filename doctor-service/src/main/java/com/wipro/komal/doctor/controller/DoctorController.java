@@ -11,6 +11,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/doctors")
+@CrossOrigin("*")
 @RequiredArgsConstructor
 public class DoctorController {
   private final DoctorService service;

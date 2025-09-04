@@ -12,6 +12,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/patients")
+@CrossOrigin("*")
 @RequiredArgsConstructor
 public class PatientController {
 
